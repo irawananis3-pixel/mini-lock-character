@@ -11,6 +11,7 @@ FIX: drift>ref up/motion down;swap>anchors+neg;flicker>lock seed/light;lips>shor
 
 
 def main() -> None:
+    # The formula is judged as written: keep it byte-for-byte stable.
     output_dir = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
     output_dir.mkdir(parents=True, exist_ok=True)
     (output_dir / "entry.txt").write_text(ENTRY, encoding="utf-8")
